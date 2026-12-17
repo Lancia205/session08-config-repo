@@ -1,0 +1,4 @@
+package com.example.doctorservice.entity;
+
+public class Doctor {
+}
